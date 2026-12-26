@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Interactive Virtual Keyboard</title>
+</head>
+<body>
+
+    <!-- Screen to show typed text -->
+    <div class="keyboard-screen" id="keyboardScreen"></div>
+
+    <!-- Main Mechanical Keyboard Container -->
+    <div class="keyboard-container" id="keyboardContainer">
+
+        <!-- Row 1 -->
+        <div class="keyboard-row">
+            <div class="key key-1 key-wider" data-key="ESC" id="ESCAPE">ESCAPE</div>
+            <div class="key key-1" data-key="1" id="1">1</div>
+            <div class="key key-1" data-key="2" id="2">2</div>
+            <div class="key key-2" data-key="3" id="3">3</div>
+            <div class="key key-2" data-key="4" id="4">4</div>
+            <div class="key key-3" data-key="5" id="5">5</div>
+            <div class="key key-4" data-key="6" id="6">6</div>
+            <div class="key key-5" data-key="7" id="7">7</div>
+            <div class="key key-3" data-key="8" id="8">8</div>
+            <div class="key key-2" data-key="9" id="9">9</div>
+            <div class="key key-1" data-key="0" id="0">0</div>
+            <div class="key key-1" data-key="-" id="-">-</div>
+            <div class="key key-1" data-key="+" id="+">+</div>
+            <div class="key key-1 key-widest" data-action="backspace" id="BACKSPACE">BACKSPACE</div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="keyboard-row">
+            <div class="key key-1 key-wider" data-key="TAB" id="TAB">TAB</div>
+            <div class="key key-1" data-key="Q" id="Q">Q</div>
+            <div class="key key-2" data-key="W" id="W">W</div>
+            <div class="key key-2" data-key="E" id="E">E</div>
+            <div class="key key-3" data-key="R" id="R">R</div>
+            <div class="key key-4" data-key="T" id="T">T</div>
+            <div class="key key-5" data-key="Y" id="Y">Y</div>
+            <div class="key key-3" data-key="U" id="U">U</div>
+            <div class="key key-2" data-key="I" id="I">I</div>
+            <div class="key key-2" data-key="O" id="O">O</div>
+            <div class="key key-1" data-key="P" id="P">P</div>
+            <div class="key key-1" data-key="[" id="[">[</div>
+            <div class="key key-1" data-key="]" id="]">]</div>
+            <div class="key key-1 key-wider" data-key="\" id="\\">\\</div>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="keyboard-row">
+            <div class="key key-1 key-widest" data-key="CAPS" id="CAPSLOCK">CAPSLOCK</div>
+            <div class="key key-1" data-key="A" id="A">A</div>
+            <div class="key key-2" data-key="S" id="S">S</div>
+            <div class="key key-2" data-key="D" id="D">D</div>
+            <div class="key key-3" data-key="F" id="F">F</div>
+            <div class="key key-4" data-key="G" id="G">G</div>
+            <div class="key key-5" data-key="H" id="H">H</div>
+            <div class="key key-3" data-key="J" id="J">J</div>
+            <div class="key key-2" data-key="K" id="K">K</div>
+            <div class="key key-2" data-key="L" id="L">L</div>
+            <div class="key key-1" data-key=";" id=";">;</div>
+            <div class="key key-1" data-key="'" id="'">'</div>
+            <div class="key key-1 key-widest" data-action="enter" id="ENTER">ENTER</div>
+        </div>
+
+        <!-- Row 4 -->
+        <div class="keyboard-row">
+            <div class="key key-1 key-widest" data-key="SHIFT" id="SHIFT">SHIFT</div>
+            <div class="key key-1" data-key="Z" id="Z">Z</div>
+            <div class="key key-2" data-key="X" id="X">X</div>
+            <div class="key key-2" data-key="C" id="C">C</div>
+            <div class="key key-3" data-key="V" id="V">V</div>
+            <div class="key key-4" data-key="B" id="B">B</div>
+            <div class="key key-5" data-key="N" id="N">N</div>
+            <div class="key key-3" data-key="M" id="M">M</div>
+            <div class="key key-2" data-key="," id=",">,</div>
+            <div class="key key-2" data-key="." id=".">.</div>
+            <div class="key key-1" data-key="/" id="/">/</div>
+            <div class="key key-1 key-widest" data-key="SHIFT" id="SHIFT">SHIFT</div>
+        </div>
+
+        <!-- Row 5 -->
+        <div class="keyboard-row">
+            <div class="key key-1" data-key="CTRL" id="CTRL">CTRL</div>
+            <div class="key key-1" data-key="WIN" id="WIN">WIN</div>
+            <div class="key key-1" data-key="ALT" id="ALT">ALT</div>
+            <div class="key key-space key-5" data-key=" " id=" "></div>
+            <div class="key key-1" data-key="ALT" id="ALT">ALT</div>
+            <div class="key key-1" data-key="FN" id="FN">FN</div>
+            <div class="key key-1" data-key="CTRL" id="CONTROL">CONTROL</div>
+        </div>
+
+    </div>
+
+    <!-- Theme Color Palette Selector Box -->
+    <div class="theme-selector">
+        <div class="color-dot dot-red-gold" data-primary="#dc2626" data-secondary="#fbbf24" data-glow="rgba(220, 38, 38, 0.6)" title="Red-Gold Theme"></div>
+        <div class="color-dot dot-blue" data-primary="#2563eb" data-secondary="#38bdf8" data-glow="rgba(37, 99, 235, 0.6)" title="Blue Theme"></div>
+        <div class="color-dot dot-pink" data-primary="#e11d48" data-secondary="#f43f5e" data-glow="rgba(225, 29, 72, 0.6)" title="Pink Theme"></div>
+        <div class="color-dot dot-green" data-primary="#059669" data-secondary="#34d399" data-glow="rgba(5, 150, 105, 0.6)" title="Green Theme"></div>
+        <div class="color-dot dot-orange" data-primary="#ea580c" data-secondary="#fb923c" data-glow="rgba(234, 88, 12, 0.6)" title="Orange Theme"></div>
+        <div class="color-dot dot-dark" data-primary="#3f3f46" data-secondary="#a1a1aa" data-glow="rgba(63, 63, 70, 0.6)" title="Dark Theme"></div>
+    </div>  
+    
+    <script src="main.js"></script>
+</body>
